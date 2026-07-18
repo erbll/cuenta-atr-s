@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#10131a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Cuenta atrás" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <title>Cuenta atrás</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <p class="eyebrow">MI PRÓXIMO AVISO</p>
+      <h1>Cuenta atrás</h1>
+      <p class="subtitle">Elige la hora a la que tienes que hacer algo.</p>
+
+      <label for="targetTime">Hora objetivo</label>
+      <input id="targetTime" type="time" step="60" />
+
+      <label for="taskName">¿Qué tienes que hacer? <span>(opcional)</span></label>
+      <input id="taskName" type="text" maxlength="60" placeholder="Ej.: tomar la medicación" />
+
+      <button id="startButton">Iniciar cuenta atrás</button>
+
+      <div class="status" id="status">Selecciona una hora para comenzar</div>
+
+      <div class="countdown" aria-live="polite">
+        <div class="time-box">
+          <strong id="hours">00</strong>
+          <span>HORAS</span>
+        </div>
+        <div class="separator">:</div>
+        <div class="time-box">
+          <strong id="minutes">00</strong>
+          <span>MINUTOS</span>
+        </div>
+        <div class="separator">:</div>
+        <div class="time-box">
+          <strong id="seconds">00</strong>
+          <span>SEGUNDOS</span>
+        </div>
+      </div>
+
+      <button id="resetButton" class="secondary" hidden>Cancelar</button>
+    </section>
+  </main>
+
+  <audio id="alarm" preload="auto">
+    <source src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav">
+  </audio>
+
+  <script src="app.js"></script>
+</body>
+</html>

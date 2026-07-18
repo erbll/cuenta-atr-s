@@ -1,0 +1,25 @@
+CUENTA ATRÁS PARA MÓVIL
+
+Archivos incluidos:
+- index.html
+- style.css
+- app.js
+- manifest.json
+- service-worker.js
+- icon.svg
+
+USO RÁPIDO
+1. Sube esta carpeta a cualquier alojamiento web (por ejemplo, GitHub Pages, Netlify o tu propio dominio).
+2. Abre la dirección desde Safari en el iPhone.
+3. Pulsa Compartir.
+4. Elige “Añadir a pantalla de inicio”.
+
+La aplicación:
+- Permite indicar una hora.
+- Muestra en grande las horas, minutos y segundos restantes.
+- Si la hora ya pasó, cuenta hasta esa misma hora del día siguiente.
+- Conserva la cuenta aunque cierres y vuelvas a abrir.
+- Vibra y emite un aviso cuando llega el momento, siempre que el móvil lo permita.
+
+NOTA
+Los navegadores móviles pueden limitar sonidos y avisos si la aplicación está cerrada por completo.
